@@ -1,5 +1,8 @@
 # Native MP HUD
 
+> [!IMPORTANT]
+> This resource is in the process of being deprecated and is no longer being actively developed. See [Native Suite](https://github.com/Senexis/RedM-Native-Suite) for the new efforts.
+
 ## Overview
 
 Native Central HUD is a RedM resource that provides a fully native implementation of the multiplayer match UI for Red Dead Redemption 2. This resource allows developers to display synchronized timers, team scores, progress meters, and status icons using the game's original MP HUD system.
